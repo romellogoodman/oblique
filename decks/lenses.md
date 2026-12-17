@@ -1,0 +1,31 @@
+# Lenses
+> Named ways of looking. Each one is a method with a question attached.
+
+- Inversion :: Ask how you would guarantee this fails, then look at how much of that you are already doing.
+- Pre-mortem :: It is a year from now and this didn't work. Tell the story of why, in the past tense.
+- Subtraction :: Improve it only by removing things. What goes first, and what do you find you didn't miss?
+- Ten times :: Imagine ten times the scale: people, size, speed or budget. What breaks first, and what becomes possible?
+- One tenth :: You have a tenth of the time and money. What survives?
+- Beginner's mind :: Explain it to someone who has never seen anything like it. Where do you reach for jargon?
+- First principles :: Set aside how this is usually done. What must be true, and what is only habit?
+- The neighbour's field :: Pick an unrelated field, such as cooking, architecture, gardening or sport. How would they solve this?
+- Second order :: Suppose it works. What happens next, and what happens after that?
+- The opposite brief :: Write the brief for the exact opposite project. What in it is tempting?
+- Time travel :: How would this have been made twenty years ago? How will it look twenty years from now?
+- The missing piece :: What is conspicuously absent? What does everyone avoid mentioning?
+- Follow the energy :: Which part do people light up about, and which part gets done out of duty? Move toward the first.
+- Constraint :: Add one hard rule: one page, one colour, one function, one day. What shape does it take?
+- The seam :: Find where two parts meet badly. Is the seam a flaw to hide, or the most interesting place?
+- Zoom out :: What larger thing is this a part of? Does it serve that, or only itself?
+- Zoom in :: Take the smallest detail and treat it as the whole project for a moment.
+- Ritual :: Treat this as something done again and again, not made once. What is the rhythm?
+- Gift :: If this were a gift for one specific person, who is it, and what would you change?
+- Maintenance :: Ignore the launch. What is it like to live with and look after in year three?
+- Play :: If this were a game, what are the rules, and how does someone win or cheat?
+- Material :: What is this actually made of? What does that material want to do?
+- Story :: Tell it as a story with a before, a turn and an after. Where is the turn?
+- The cut :: You get one sentence and one image to present it. Which?
+- Swapped roles :: Swap who gives and who receives, who makes and who uses. What appears?
+- Evidence :: What would you need to see to change your mind about this? Have you looked?
+- The cheap experiment :: What could you try this afternoon that would teach you the most?
+- Stakes :: Who loses something if this succeeds?

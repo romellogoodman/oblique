@@ -1,0 +1,51 @@
+# Turns
+> Short, sideways instructions. Draw one when the work has stopped moving.
+
+- Make the smallest version that would still embarrass you.
+- What would this be if it had to be finished today?
+- Remove the part you are proudest of.
+- Swap the first step with the last.
+- Let the mistake stay and build around it.
+- Do the boring version on purpose.
+- Who is this not for? Make it for them.
+- Make it slower.
+- Make it louder than is polite.
+- Halve it.
+- Double only one thing.
+- Describe it without using its name.
+- Find the oldest part and ask what it wants.
+- What are you protecting?
+- Treat the constraint as the brief.
+- Answer a smaller question.
+- Borrow the structure of something unrelated.
+- Leave the gap visible.
+- Make the default the opposite.
+- What would you do with no audience?
+- Work from the end backwards.
+- Use one material only.
+- Give the decision to the next person who walks in.
+- Name the thing nobody has said yet.
+- Turn the tool around and use the handle.
+- The side effect is the product.
+- Go where the friction is, and stay.
+- Stop explaining; show one.
+- Put the edges in the middle.
+- Make it by hand, once.
+- Look at it from very far away.
+- Shrink it to the size of a thumbnail.
+- Follow the part that bores you until it stops.
+- Ask what it costs to keep.
+- Change the unit of measurement.
+- Finish something else first.
+- Invite the wrong expert.
+- Keep the accident, discard the plan.
+- Make two and compare them.
+- What question is this the answer to?
+- Trust the first draft's instinct, not its words.
+- Say it to one person.
+- Take away the thing that makes it safe.
+- Give it a rule it cannot break.
+- What would make this funny?
+- Start in the middle.
+- Let it be a little ugly.
+- Use what is already on the table.
